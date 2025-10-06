@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Classic T-Shirt",
+    "price": 15.99,
+    "category": "Clothing",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 2,
+    "name": "Running Shoes",
+    "price": 49.99,
+    "category": "Footwear",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 3,
+    "name": "Leather Wallet",
+    "price": 25.0,
+    "category": "Accessories",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 4,
+    "name": "Smart Watch",
+    "price": 199.99,
+    "category": "Electronics",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth Headphones",
+    "price": 89.99,
+    "category": "Electronics",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 6,
+    "name": "Backpack",
+    "price": 45.0,
+    "category": "Accessories",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 7,
+    "name": "Sports Jacket",
+    "price": 79.99,
+    "category": "Clothing",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 8,
+    "name": "Formal Shoes",
+    "price": 120.0,
+    "category": "Footwear",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 9,
+    "name": "Sunglasses",
+    "price": 30.0,
+    "category": "Accessories",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 10,
+    "name": "Wireless Mouse",
+    "price": 20.0,
+    "category": "Electronics",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 11,
+    "name": "Denim Jeans",
+    "price": 55.0,
+    "category": "Clothing",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 12,
+    "name": "Office Bag",
+    "price": 65.0,
+    "category": "Accessories",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 13,
+    "name": "Casual Sneakers",
+    "price": 70.0,
+    "category": "Footwear",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 14,
+    "name": "Wireless Keyboard",
+    "price": 35.0,
+    "category": "Electronics",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 15,
+    "name": "Hoodie",
+    "price": 40.0,
+    "category": "Clothing",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 16,
+    "name": "Sandals",
+    "price": 25.0,
+    "category": "Footwear",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 17,
+    "name": "Laptop Sleeve",
+    "price": 18.0,
+    "category": "Accessories",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 18,
+    "name": "Gaming Headset",
+    "price": 59.0,
+    "category": "Electronics",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 19,
+    "name": "Track Pants",
+    "price": 35.0,
+    "category": "Clothing",
+    "image": "https://via.placeholder.com/200"
+  },
+  {
+    "id": 20,
+    "name": "Loafers",
+    "price": 95.0,
+    "category": "Footwear",
+    "image": "https://via.placeholder.com/200"
+  }
+]
